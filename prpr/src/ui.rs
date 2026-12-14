@@ -516,7 +516,7 @@ impl Slider {
 
             touch: None,
             rect: Rect::default(),
-            pos: f32::INFINITY,
+            pos: <f32>::INFINITY,
         }
     }
 
